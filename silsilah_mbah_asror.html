@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silsilah Keluarga Mbah Asror - Badariyah</title>
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      body {
+        @apply bg-white text-slate-800 antialiased selection:bg-slate-100;
+      }
+      .tree {
+        @apply flex flex-col items-center;
+      }
+      .root {
+        @apply flex justify-center mb-0;
+      }
+      .node {
+        @apply inline-block text-center relative whitespace-nowrap transition-all duration-300 ease-in-out;
+      }
+      .root-node {
+        @apply bg-gradient-to-br from-slate-900 via-slate-800 to-slate-950 text-white font-bold text-sm md:text-base px-6 py-3 rounded-2xl shadow-lg border border-slate-800 tracking-wide hover:scale-[1.03] hover:shadow-indigo-500/10;
+      }
+      .gen1 {
+        @apply bg-gradient-to-br from-slate-800 to-slate-700 text-white font-bold text-[12px] md:text-[13px] px-5 py-2.5 rounded-xl border border-slate-700 shadow-md hover:scale-[1.03] hover:shadow-slate-500/10;
+      }
+      .gen2 {
+        @apply bg-white text-slate-800 font-semibold text-[11.5px] px-5 py-2.5 rounded-xl border border-slate-200 shadow-[0_2px_8px_-3px_rgba(0,0,0,0.05)] hover:shadow-md hover:border-slate-300 hover:scale-[1.02] min-w-[130px];
+      }
+      .gen3 {
+        @apply bg-white text-slate-700 text-[10.5px] px-4 py-2 rounded-lg border border-dashed border-slate-300 hover:border-slate-400 hover:shadow-sm hover:scale-[1.02] min-w-[110px];
+      }
+      .gen4 {
+        @apply bg-white text-slate-600 text-[10px] px-3 py-1.5 rounded-md border border-slate-200 hover:border-slate-300 hover:shadow-sm hover:scale-[1.02] min-w-[90px];
+      }
+      .spouse {
+        @apply text-[9.5px] text-slate-500 italic block mt-0.5 font-normal;
+      }
+      .alm {
+        @apply inline-flex items-center px-1.5 py-0.5 rounded text-[8.5px] font-bold bg-slate-100 text-slate-500 border border-slate-200 mr-0.5 uppercase tracking-wider;
+      }
+      .gen1 .alm {
+        @apply bg-slate-800 text-slate-400 border-slate-700;
+      }
+      
+      /* Connectors */
+      .v-line-down {
+        @apply w-[1.5px] h-6 bg-slate-300 flex-shrink-0;
+      }
+      .children-row {
+        @apply flex justify-center gap-4 flex-wrap pt-6 relative;
+      }
+      .child-col {
+        @apply flex flex-col items-center relative;
+      }
+      .child-col::before {
+        content: '';
+        @apply block w-[1.5px] h-6 bg-slate-300 mb-0;
+      }
+      .grandchildren-row {
+        @apply flex justify-center gap-3 flex-wrap pt-5 relative;
+      }
+      .gc-col {
+        @apply flex flex-col items-center;
+      }
+      .gc-col::before {
+        content: '';
+        @apply block w-[1.5px] h-5 bg-slate-300;
+      }
+      .ggc-row {
+        @apply flex justify-center gap-2 flex-wrap pt-4;
+      }
+      .ggc-col {
+        @apply flex flex-col items-center;
+      }
+      .ggc-col::before {
+        content: '';
+        @apply block w-[1.5px] h-4 bg-slate-300;
+      }
+      
+      .section-block {
+        @apply mb-12 w-full max-w-[1600px] mx-auto;
+      }
+      .section-header {
+        @apply flex justify-center mb-0;
+      }
+    }
+    
+    @media print {
+      body { @apply p-2 text-[10px]; }
+      h1 { @apply text-base; }
+      .v-line-down, .child-col::before, .gc-col::before, .ggc-col::before {
+        @apply bg-slate-400;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="max-w-[1600px] mx-auto px-4 py-10">
+    <div class="text-center mb-12">
+      <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mb-2 uppercase">Silsilah Keluarga Mbah Asror – Badariyah</h1>
+      <p class="text-slate-500 text-sm max-w-md mx-auto">Bagan silsilah keturunan dan putra-putri Mbah Asror bersama Badariyah</p>
+    </div>
+
+  <!-- ROOT -->
+  <div class="tree">
+    <div class="root">
+      <div class="node root-node">Mbah Asror × Badariyah</div>
+    </div>
+    <div class="v-line-down"></div>
+  </div>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CABANG 1 : Alm Mbah Tuminah -->
+  <!-- ════════════════════════════════════════ -->
+  <div class="section-block">
+    <div class="section-header">
+      <div class="node gen1">
+        <div><span class="alm">Alm.</span> Mbah Tuminah × <span class="alm">Alm.</span> Mbah Dolah Mukri</div>
+      </div>
+    </div>
+
+    <!-- Gen2 children of Tuminah -->
+    <div class="children-row">
+
+      <!-- Alm. Ibu Harminah -->
+      <div class="child-col">
+        <div class="node gen2"><span class="alm">Alm.</span> Ibu Harminah × Bp Dalmami</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Bu Puji<br><span class="spouse">2 putra, 1 putri</span></div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bu Itun<br><span class="spouse">2 putra</span></div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Ardi</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Pak Irfan<br><span class="spouse">1 putri, 1 putra</span></div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Erfan</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alm. Bpk M. Rofik -->
+      <div class="child-col">
+        <div class="node gen2"><span class="alm">Alm.</span> Bpk M. Rofik × <span class="alm">Almh.</span> Bu Hit</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Bu Salma Mumtaza × Zaenal Arivin<br><span class="spouse">(Plosokuning, Sleman)</span></div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Rifda Mubarokah<br><span class="spouse">(Plosokuning, Sleman)</span></div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Hasan Fardani × Septiana Wulansari<br><span class="spouse">Plosokuning, Sleman (Yogyakarta)</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ibu Istiqomah -->
+      <div class="child-col">
+        <div class="node gen2">Ibu Istiqomah × <span class="alm">Alm.</span> Pak Supar</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Bu In</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bu Nurul Hidayah × Yadi Kurnia<br><span class="spouse">(Bandung)</span></div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Rival Ramadhan</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Fathurrahman</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Rama Waluya</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bpk Mufid</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Ibu Kalim</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bpk Huda</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ibu Khoiriyah -->
+      <div class="child-col">
+        <div class="node gen2">Ibu Khoiriyah × Bpk Mustofa</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Bu Lailatul Janah × Choirul Umam<br><span class="spouse">(Temanggung)</span></div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Adip Setiawan</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Alvin Maulana</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bpk Ahmad Nasikin × Ibu Siti Munawaroh<br><span class="spouse">(Mantingan)</span>
+            </div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">M. Rendra Hanafi</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">M. Naufal Azmi</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bu Fadhilatun Wahyuni × Doni Kusnantyo<br><span class="spouse">(Yogyakarta)</span>
+            </div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Elena Flory Devikal Kusnan</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Dixie Kusnan Atmojo</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bu Siti Kozinatun × Proyo Santoso<br><span class="spouse">(Seyegan, Sleman)</span>
+            </div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Maretha Dais Puspita</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Adelia Safira</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Rafa Diki Santoso</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Marsya Salsabila</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bu Laelatul Khasanah × Ariyanto<br><span class="spouse">(Ngluwar)</span></div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Pranata Giovani Azam</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bu Ikah -->
+      <div class="child-col">
+        <div class="node gen2">Bu Ikah × Bpk Poniran</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Bpk Dimas Purnomo × Risma Yusmaningsih</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">—</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Dini Melani</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ibu Karomah -->
+      <div class="child-col">
+        <div class="node gen2">Ibu Karomah × Bpk M. Klasin</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Bu Ajeng</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Bu Tina</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">—</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Aris -->
+      <div class="child-col">
+        <div class="node gen2">Pak Aris × Bu Siti</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Rizki</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Nida</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end children-row cabang 1 -->
+  </div>
+
+  <hr class="border-slate-100 my-10 w-full max-w-7xl mx-auto">
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CABANG 2 : Bpk H. Muhtamin -->
+  <!-- ════════════════════════════════════════ -->
+  <div class="section-block">
+    <div class="section-header">
+      <div class="node gen1">Bpk H. Muhtamin × Ibu Hj. Maryam</div>
+    </div>
+
+    <div class="children-row">
+
+      <!-- Bu Rina -->
+      <div class="child-col">
+        <div class="node gen2">Bu Rina Ristiyani × Bpk Johanes</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Nur Alisra Agam × Amalia Firdausa</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Nur Novanda Agam × Neng Poppy Aningtyas Putri</div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Naisha Almeera Agam</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Nurezky Agam</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Zahra Khairunisa Agam</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bpk Ahmad Herman -->
+      <div class="child-col">
+        <div class="node gen2">Bpk Ahmad Herman Fakhrudin × Bu Aulia Rokhani</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Althaf El Fatih Akhmad</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bpk Danang -->
+      <div class="child-col">
+        <div class="node gen2">Bpk Danang Wijanarko × Bu Ponanik</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Raja Seva Muhammad Nasuha</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Muhammad Idrus Farhan</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="border-slate-100 my-10 w-full max-w-7xl mx-auto">
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CABANG 3 : Ibu Sulimah -->
+  <!-- ════════════════════════════════════════ -->
+  <div class="section-block">
+    <div class="section-header">
+      <div class="node gen1">Ibu Sulimah × Bpk H. Mudjiono</div>
+    </div>
+
+    <div class="children-row">
+
+      <!-- Pak H. Achmad Wahib -->
+      <div class="child-col">
+        <div class="node gen2">Pak H. Achmad Wahib × Bu Hj. Wiwin Haryanti</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Erwan Ahmad Khalifi × Nurul Fajriyah</div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Hana Qotrunada Khalifi</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Hanif Muazzam Khalifi</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Hagia Nasyauqi Khalifi</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Fiki Erwansyah × Niat Rita Zai</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Robi Ilham Fauzi × Chika Raichany Tama</div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Ibrahim Kafeel Al Abqary</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Dani Akbar</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Achmad Wahab -->
+      <div class="child-col">
+        <div class="node gen2">Pak Achmad Wahab × Bu Haryanti</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Putri Halawati Alifah × Riki Purnawan</div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Alifian Ziyan Purnawan</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">Arshaka Artharrazka Purnawan</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Aldi Dwi Sapta Putra × Afri Gusti Safira</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Achmad Sudjito -->
+      <div class="child-col">
+        <div class="node gen2">Pak Achmad Sudjito × Bu Siti Qomariah</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Virgina Aprelia Istiqomah</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Regghina Meybella Shoffa</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Achmad Zaeni -->
+      <div class="child-col">
+        <div class="node gen2">Pak Achmad Zaeni × Bu Febriyanti</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Muhammad Ikhsan Aditya</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Novi Dwi Andriyani</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Achmad Fauzan -->
+      <div class="child-col">
+        <div class="node gen2">Pak Achmad Fauzan × Bu Arfiah</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Aldila Ramadina</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Adelia Azzahra</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Achmad Ghozali -->
+      <div class="child-col">
+        <div class="node gen2">Pak Achmad Ghozali × Bu Sri Wigati</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Daffa' Rizq Ramadhan</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Dafina Dwi Aprilia</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Dayyan Ragil At Thahir</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bu Ermu Kasumawati -->
+      <div class="child-col">
+        <div class="node gen2">Bu Ermu Kasumawati × Pak Gunawan Agus Triono</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Rifki Adam Kusumaputra</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Muhammad Rafi Kusumaputra</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Muhammad Rafa Kusumaputra</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bu Siti Muslimah -->
+      <div class="child-col">
+        <div class="node gen2">Bu Siti Muslimah × Pak Sudiono</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Muhammad Rafi Andromeda Putradima</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Maheranaa Mumtaj Putridima</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bu Mulyati -->
+      <div class="child-col">
+        <div class="node gen2">Bu Mulyati × Pak M. Agus Salim</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Syaira Hafla Ramadhanti Salim</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Rasyid Luthfi Salim</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="border-slate-100 my-10 w-full max-w-7xl mx-auto">
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CABANG 4 : Ibu Siti Aminah -->
+  <!-- ════════════════════════════════════════ -->
+  <div class="section-block">
+    <div class="section-header">
+      <div class="node gen1">Ibu Siti Aminah × <span class="alm" style="color:#bbb">Alm.</span> Bpk Muh. Zulaini</div>
+    </div>
+
+    <div class="children-row">
+
+      <!-- Pak M. Soderi -->
+      <div class="child-col">
+        <div class="node gen2">Pak M. Soderi × Ibu Tarmi</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Ahmad Taofik Hidayat × Mba Ida</div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Jihan Nada Tsabita</div>
+              </div>
+              <div class="ggc-col">
+                <div class="node gen4">M. Nizam Ammar Tsaqib</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Ahmad Nur Imawan</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Ahmad Nur Fahmi</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bu Siti Farikah -->
+      <div class="child-col">
+        <div class="node gen2">Bu Siti Farikah × Bp Supangkat AMZ</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Dian Retno Kusumaningrum × Mas Agus Prastowo</div>
+            <div class="ggc-row">
+              <div class="ggc-col">
+                <div class="node gen4">Annchi Ifra Mikayla</div>
+              </div>
+            </div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Adinda Dewani Suryo Guritno</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Arrum Puspo Anggito Atmojo</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Farid Subhan -->
+      <div class="child-col">
+        <div class="node gen2">Pak Farid Subhan × Ibu Amalia</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Fahlia Kurniawati</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Firma Berliana Zulaini</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3"><span class="alm">Alm.</span> Muhammad Alfatih</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Fasaha Catur Permadani</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Misbakhudin -->
+      <div class="child-col">
+        <div class="node gen2">Pak Misbakhudin × Ibu Heni Yustati</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Rahmawati Misni Anggraini</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">M. Khumaini Khasani</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3"><span class="alm">Almh.</span> Husnul Khotimah</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pak Samsul Hidayat -->
+      <div class="child-col">
+        <div class="node gen2">Pak Samsul Hidayat × Ibu Sarwandani</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Hilda Nur Assyifa</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Zona Afrida Dewi Mahardika</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Haidar Ahmad Yudystira Hidayat</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="border-slate-100 my-10 w-full max-w-7xl mx-auto">
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CABANG 5 : Bpk H. Maryono -->
+  <!-- ════════════════════════════════════════ -->
+  <div class="section-block">
+    <div class="section-header">
+      <div class="node gen1">Bpk H. Maryono × Ibu Hj. Umi Rohmah</div>
+    </div>
+
+    <div class="children-row">
+
+      <div class="child-col">
+        <div class="node gen2">Bu Nurul Maulida × Pak Sulistyanto</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Adzkiya Nurus Syifa</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Adzkiya Farhatun Nisa</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Afnan Ahsanul Adzkiya</div>
+          </div>
+          <div class="gc-col">
+            <div class="node gen3">Adzkiya Hasna Mufida</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="child-col">
+        <div class="node gen2">Pak Nurman Abdul Rohman × Bu Nisa</div>
+        <div class="grandchildren-row">
+          <div class="gc-col">
+            <div class="node gen3">Sidqia</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="child-col">
+        <div class="node gen2">Mas Luthfi</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Legend -->
+  <div class="mt-16 p-6 bg-slate-50/50 rounded-2xl border border-slate-100 max-w-4xl mx-auto shadow-sm">
+    <div class="text-xs font-semibold text-slate-700 mb-3 text-center uppercase tracking-wider">Keterangan Hubungan Keluarga</div>
+    <div class="flex flex-wrap justify-center gap-6 text-[11px] text-slate-600">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-4 h-4 bg-gradient-to-br from-slate-800 to-slate-700 rounded shadow-sm"></span>
+        <span class="font-medium">Anak Mbah Asror (Gen 1)</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-4 h-4 bg-white rounded border border-slate-200 shadow-[0_2px_8px_-3px_rgba(0,0,0,0.05)]"></span>
+        <span class="font-medium">Cucu (Gen 2)</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-4 h-4 bg-white rounded border border-dashed border-slate-300"></span>
+        <span class="font-medium">Cicit (Gen 3)</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-4 h-4 bg-white rounded border border-slate-200"></span>
+        <span class="font-medium">Generasi 4</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[8.5px] font-bold bg-slate-100 text-slate-500 border border-slate-200 uppercase tracking-wider">Alm / Almh</span>
+        <span class="font-medium">Almarhum / Almarhumah</span>
+      </div>
+    </div>
+  </div>
+
+  </div>
+</body>
+
+</html>
